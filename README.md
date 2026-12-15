@@ -1,5 +1,6 @@
 # Henri Ledoux Same
 
+Étudiant en **Master 1 Business Intelligence (BI-DA)** à Saint Jean School of Management (SJM), Yaoundé.
 Diplômé d'une **Licence professionnelle en Management et Techniques Quantitatives** (Institut Universitaire Saint Jean, Yaoundé), mention assez bien.
 Je travaille sur la donnée au service de la décision : rapprocher des fichiers administratifs, fiabiliser des identifiants, mesurer, puis restituer dans un outil qu'un service peut utiliser.
 
