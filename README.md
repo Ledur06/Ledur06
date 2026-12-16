@@ -14,6 +14,8 @@ Convertit des archives PDF natives ou scannées en classeurs Excel structurés e
 - Reconstitution des tableaux étalés sur plusieurs pages, traçabilité de chaque ligne jusqu'à sa page d'origine.
 - Feuille de contrôle qualité qui signale les zones incertaines ; fonctionnement hors ligne.
 
+Le dépôt public est une démonstration ; le moteur est développé en privé.
+
 ## Stage à la DGI
 
 - Mémoire de licence (soutenu le 24 septembre 2026, 17/20) : spécification d'un outil de suivi fiscal des titulaires de commandes publiques, rapprochement de fichiers administratifs et fiabilisation des identifiants.
